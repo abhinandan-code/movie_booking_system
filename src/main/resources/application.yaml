@@ -1,0 +1,5 @@
+spring:
+  application:
+    name: movie_booking_system
+  kafka:
+    bootstrap-servers: localhost:9092
