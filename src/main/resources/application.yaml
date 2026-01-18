@@ -1,5 +1,2 @@
-spring:
-  application:
-    name: movie_booking_system
-  kafka:
-    bootstrap-servers: localhost:9092
+jwt:
+  secret: my-super-secure-secret-key-which-is-at-least-32-chars
